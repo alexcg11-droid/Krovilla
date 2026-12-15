@@ -48,7 +48,7 @@ button:disabled{opacity:.5}
 <div id="ui"><h1>KROVILLA</h1><small>Main Lobby<br>Point and pull the trigger (VR) or click to use the menu. Drag to look around. In a room, push your hands off the ground to move (WASD + Space on desktop). Squeeze both grips in VR to leave. Doors: press E near one (trigger in VR), click the wall button inside, or poke it with your hand. Mic test: keys 1–5 (0 resets).</small><br><button id="vr" disabled>Checking VR…</button> <button id="micbtn">Allow microphone</button><div id="micst"><small>Microphone: asking…</small></div><div class="pwast"></div><button class="instBtn alt" hidden>Install app</button></div>
 <div id="room"></div><button id="leave">Leave room</button><div id="load"><canvas id="lc"></canvas></div>
 <div id="welcome"><div class="wbox"><h1>Welcome to Krovilla</h1><p>Thanks for getting the game! Krovilla uses your <b>microphone</b>: the night monster listens to how loud you are, and it can copy your voice.</p><p><small>Your voice is only used while you play. It stays on your headset and is never sent anywhere.</small></p><button id="wbtn">Allow microphone</button><br><button id="wskip" class="alt">Continue without microphone</button><div class="pwast"></div><button class="instBtn alt" hidden>Install app</button></div></div>
-<script src="three.min.js"></script>
+<script src="https://unpkg.com"></script>
 <script>
 const T=THREE,V=()=>new T.Vector3(),P=(x,y,z)=>new T.Vector3(x,y,z);
 let starM;const scene=new T.Scene();scene.background=new T.Color(0x05070f);scene.fog=new T.Fog(0x05070f,8,46);
